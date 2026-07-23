@@ -1,0 +1,31 @@
+update-interval-ticks: 10
+
+title-animation-speed: 2
+
+title:
+  - "<gradient:#FF6B35:#FFD166><bold>✦ NexusScoreboard ✦</bold></gradient>"
+  - "<gradient:#FFD166:#06D6A0><bold>✦ NexusScoreboard ✦</bold></gradient>"
+  - "<gradient:#06D6A0:#118AB2><bold>✦ NexusScoreboard ✦</bold></gradient>"
+  - "<gradient:#118AB2:#FF6B35><bold>✦ NexusScoreboard ✦</bold></gradient>"
+
+lines:
+  - "<gray>──────────────────</gray>"
+  - " <white>Player:</white> <yellow>%player%</yellow>"
+  - " <white>World:</white> <aqua>%world%</aqua>"
+  - " <white>Online:</white> <green>%online%</green><gray>/</gray><green>%max_players%</green>"
+  - "<gray>──────────────────</gray>"
+  - " <white>Ping:</white> <gold>%ping%ms</gold>"
+  - " <white>TPS:</white> <green>%tps%</green>"
+  - "<gray>──────────────────</gray>"
+  - " <white>Date:</white> <light_purple>%date%</light_purple>"
+  - " <white>Time:</white> <light_purple>%time%</light_purple>"
+  - "<gray>──────────────────</gray>"
+
+default-enabled: true
+
+messages:
+  scoreboard-enabled: "<green>Scoreboard enabled.</green>"
+  scoreboard-disabled: "<red>Scoreboard disabled.</red>"
+  reload-success: "<green>NexusScoreboard reloaded successfully.</green>"
+  no-permission: "<red>You do not have permission to do that.</red>"
+  unknown-subcommand: "<red>Unknown subcommand. Use <white>/nsb toggle</white> or <white>/nsb reload</white>.</red>"

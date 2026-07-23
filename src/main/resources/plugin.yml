@@ -1,0 +1,24 @@
+name: NexusScoreboard
+version: 1.0.0
+api-version: '1.21'
+main: dev.craftforge.nexusscoreboard.NexusScoreboard
+author: CraftForge
+softdepend:
+  - PlaceholderAPI
+
+commands:
+  nsb:
+    description: NexusScoreboard main command.
+    aliases:
+      - scoreboard
+      - sb
+    usage: /nsb <toggle|reload>
+    permission: nexusscoreboard.use
+
+permissions:
+  nexusscoreboard.use:
+    description: Allows toggling the personal scoreboard.
+    default: true
+  nexusscoreboard.admin:
+    description: Allows reloading the plugin configuration.
+    default: op
